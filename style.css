@@ -1,0 +1,162 @@
+/* =================== */
+/* 1 - CHEGARALAR (Borders) */
+/* =================== */
+.bordered {
+    border: 1px solid;
+}
+
+.bor-black {
+    border-color: black;
+}
+
+.bor-rad10 {
+    border-radius: 10px;
+}
+
+.bor-red {
+    border-color: red;
+}
+
+.bor-rad25 {
+    border-radius: 25px;
+}
+
+.bg-deepskyblue {
+    background: deepskyblue;
+}
+
+.bord-left {
+    border-left: 2px solid;
+}
+
+.bor-green {
+    border-color: green;
+}
+
+.bg-azure {
+    background: azure;
+}
+
+/* =================== */
+/* 2 - SOYALAR (Shadows) */
+/* =================== */
+
+/* Matn soyasi */
+.text-back-black-shad {
+    text-shadow: 2px 1px 5px black;
+}
+
+.text-blue-bot-left-shad {
+    text-shadow: -5px 5px 3px deepskyblue;
+}
+
+.text-green-top-right-shad {
+    text-shadow: 8px -5px 4px yellow;
+}
+
+/* Blok soyasi */
+.box-back-black-shad {
+    box-shadow: 4px 4px 10px black;
+}
+
+.box-green-top-left-shad {
+    box-shadow: -6px -6px 12px green;
+}
+
+.box-blue-bot-right-shad {
+    box-shadow: 6px 6px 12px deepskyblue;
+}
+
+.box-back-silver-shad {
+    box-shadow: 4px 4px 10px silver;
+}
+
+/* =================== */
+/* 3 - ANIMATSIYALAR */
+/* =================== */
+
+/* Kvadrat o‘lchami */
+.square {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 1 — o‘nga yurib qaytish */
+.anim-move {
+    transition: transform 1s;
+}
+
+.anim-move:active {
+    transform: translateX(200px);
+}
+
+/* 2 — aylanish */
+.anim-spin {
+    transition: transform 1s;
+}
+
+.anim-spin:active {
+    transform: rotate(360deg);
+}
+
+/* 3 — rangini o‘zgartirish */
+.anim-chamelion {
+    transition: background 1s;
+}
+
+.anim-chamelion:hover {
+    background: orange;
+}
+
+/* 4 — hammasi birdaniga */
+.anim-all {
+    transition: all 1s ease;
+}
+
+.anim-all:hover {
+    background: pink;              /* rang o‘zgaradi */
+    transform: translateX(100px)   /* yon tomonga yuradi */
+               rotate(360deg)      /* aylanadi */
+               scale(1.2);         /* kattalashadi */
+    box-shadow: 0 0 20px black;    /* soyasi paydo bo‘ladi */
+}
+
+/* =================== */
+/* 4 - CARD DIZAYN */
+/* =================== */
+.card {
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.card_head {
+    background: #ddd;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.card_body {
+    padding: 10px;
+}
+
+/* =================== */
+/* 5 - FLEXBOX LAYOUT */
+/* =================== */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.box-1 {
+    flex: 1 1 200px;
+}
+
+.box-2 {
+    flex: 2 1 400px;
+}
